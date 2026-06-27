@@ -1,0 +1,12 @@
+.productcard{
+    display: flex;
+    width: 160px;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+.img{
+    width: 150px;
+    height: 150px;
+}

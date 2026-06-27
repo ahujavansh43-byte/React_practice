@@ -1,0 +1,19 @@
+
+.productcont{
+   display: flex;
+   flex-wrap: wrap; 
+}
+.pagenum{
+    padding: 5px;
+    margin: 2px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.paginationcont{
+    padding: 5px;
+
+}
+.active{
+    color:white;
+    background-color: aqua;
+}
